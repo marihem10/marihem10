@@ -23,4 +23,4 @@
   - **Firebase連携:** リアルタイムなデータ管理と安全なユーザー認証を導入しました。
 
 ##  Contact
-- **Email:** [ljm101010@naver.com]
+- **Email:** [leejimin101010@gmail.com]
