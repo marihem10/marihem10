@@ -1,26 +1,15 @@
-# Hi, I'm JImin Lee
+# Hi, I'm Jimin Lee
 **日本でのITエンジニア就職を目指す、学生デベロッパーです。**
 
-##  About My Approach
-単にコードを書くのではなく、「なぜその技術を使うのか」「どうすればチームやユーザーに貢献できるか」を考えながら開発に取り組むことを重視しています。
-
-- **フルスタックな視点:** フロントエンドのUI構築から、バックエンドのDB設計・サーバー連携まで、Webサービス全体の仕組みを理解した開発を目指しています。
-
-## 🛠 Tech Stack
-### Frontend
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-
-### Backend
-<img src="https://img.shields.io/badge/Node.js-339939?style=flat-square&logo=Node.js&logoColor=white"/> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
-
-## Featured Project
+## 💻 Projects
 **[📚 Bufs Book Review](https://github.com/marihem10/bufs-book-review)**
-学生向けの書籍レビュー共有コミュニティサイト。個人開発（フルスタック）で構築しました。
+学生向けの書籍レビュー共有コミュニティサイト。（個人開発）
 
-- **工夫したポイント (技術的な課題解決):**
-  - **動的UIの実装:** ユーザーのアクセス時間帯に応じて背景が自動変化する機能を実装し、UXを向上させました。
-  - **サーバー起動の最適化:** 待機状態のサーバーをスムーズに起動させる独自のロジックを構築し、シームレスなデータ連携を実現しました。
-  - **Firebase連携:** リアルタイムなデータ管理と安全なユーザー認証を導入しました。
+**[🗺️ Korea-Japan Trip](https://github.com/marihem10/korea-japan-trip)**
+釜山と福岡の観光地を紹介するマップベースのWebサービス。（ハッカソンチーム開発・準優勝）
 
-##  Contact
-- **Email:** [leejimin101010@gmail.com]
+**[💰 Smart Expense Tracker](https://github.com/marihem10/smart-expense-tracker)**
+衝動買いを防止するための支出管理Webサービス。（個人開発）
+
+## 📫 Contact
+- **Email:** leejimin101010@gmail.com
